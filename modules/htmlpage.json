@@ -1,0 +1,10 @@
+{
+  "name": "htmlpage",
+  "owner": "aleksmir-dev",
+  "version": "0.1.0",
+  "description": "HTML-страница: контент создаёт и правит ассистент из чата",
+  "source": "https://github.com/aleksmir-dev/neurocad-dev",
+  "ui_path": "/htmlpage",
+  "reserved": true,
+  "created_at": "2026-12-16"
+}

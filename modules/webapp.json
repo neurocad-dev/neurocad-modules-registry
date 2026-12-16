@@ -1,0 +1,10 @@
+{
+  "name": "webapp",
+  "owner": "aleksmir-dev",
+  "version": "0.1.0",
+  "description": "Ядро приложения: навигатор, пользователи, роли, настройки, вход",
+  "source": "https://github.com/aleksmir-dev/neurocad-dev",
+  "ui_path": "/core/webapp",
+  "reserved": true,
+  "created_at": "2026-12-16"
+}

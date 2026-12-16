@@ -1,0 +1,10 @@
+{
+  "name": "catalog",
+  "owner": "aleksmir-dev",
+  "version": "0.1.0",
+  "description": "Каталог страниц: дерево-оглавление над карточками HTML-страниц",
+  "source": "https://github.com/aleksmir-dev/neurocad-dev",
+  "ui_path": "/catalog",
+  "reserved": true,
+  "created_at": "2026-12-16"
+}
