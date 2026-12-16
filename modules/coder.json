@@ -1,0 +1,10 @@
+{
+  "name": "coder",
+  "owner": "aleksmir-dev",
+  "version": "0.1.0",
+  "description": "Генератор кода: агент Deep Code правит код в черновике, выкладка по кнопке",
+  "source": "https://github.com/aleksmir-dev/neurocad-dev",
+  "ui_path": "/coder",
+  "reserved": true,
+  "created_at": "2026-12-16"
+}

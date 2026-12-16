@@ -33,6 +33,11 @@ def main() -> int:
         for key in ("owner", "version", "description"):
             if not str(data.get(key) or "").strip():
                 errors.append(f"{path.name}: пустое поле {key}")
+        # Короткие имена (<= 8 символов) — только после ревью (reviewed=true)
+        if len(stem) <= 8 and not data.get("reviewed"):
+            errors.append(
+                f"{path.name}: короткое имя (<= 8 символов) — нужно ревью: добавьте \"reviewed\": true при одобрении"
+            )
         if stem in seen:
             errors.append(f"{path.name}: имя уже занято файлом {seen[stem]}")
         seen[stem] = path.name

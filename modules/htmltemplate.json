@@ -1,0 +1,10 @@
+{
+  "name": "htmltemplate",
+  "owner": "aleksmir-dev",
+  "version": "0.1.0",
+  "description": "Шаблон HTML: базовый каркас страницы со слотом content и CSS",
+  "source": "https://github.com/aleksmir-dev/neurocad-dev",
+  "ui_path": "/htmltemplate",
+  "reserved": true,
+  "created_at": "2026-12-16"
+}

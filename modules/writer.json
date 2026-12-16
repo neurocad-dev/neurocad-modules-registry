@@ -1,0 +1,10 @@
+{
+  "name": "writer",
+  "owner": "aleksmir-dev",
+  "version": "0.1.0",
+  "description": "Генератор статей: пишет статьи на HTML-страницы (карточки htmlpage, slug /page/<дата>/<время>)",
+  "source": "https://github.com/aleksmir-dev/neurocad-dev",
+  "ui_path": "/writer",
+  "reserved": true,
+  "created_at": "2026-12-16"
+}
