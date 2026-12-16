@@ -7,5 +7,6 @@
   "ui_path": "/generator",
   "reserved": true,
   "created_at": "2026-12-16",
-  "note": "reserved by owner"
+  "note": "reserved by owner",
+  "reviewed": true
 }
