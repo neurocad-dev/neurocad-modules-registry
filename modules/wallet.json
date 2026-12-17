@@ -1,0 +1,10 @@
+{
+  "name": "wallet",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Баланс, история операций, пополнения, списания за услуги",
+  "source": "https://github.com/neurocad-dev/module-wallet",
+  "ui_path": "/wallet",
+  "created_at": "2026-12-17",
+  "reviewed": true
+}

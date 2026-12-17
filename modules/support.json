@@ -1,0 +1,10 @@
+{
+  "name": "support",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Чат поддержки для клиентов и гостей, лента обращений для владельца",
+  "source": "https://github.com/neurocad-dev/module-support",
+  "ui_path": "/support",
+  "created_at": "2026-12-17",
+  "reviewed": true
+}

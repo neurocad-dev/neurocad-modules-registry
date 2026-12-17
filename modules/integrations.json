@@ -1,0 +1,9 @@
+{
+  "name": "integrations",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "OAuth, платёжные провайдеры, чеки — настройки и журналы",
+  "source": "https://github.com/neurocad-dev/module-integrations",
+  "ui_path": "/integrations",
+  "created_at": "2026-12-17"
+}

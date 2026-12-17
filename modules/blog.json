@@ -1,0 +1,14 @@
+{
+  "name": "blog",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Публичный блог, SEO (sitemap/robots), генерация статей через LLM",
+  "source": "https://github.com/neurocad-dev/module-blog",
+  "ui_path": "/blog-admin",
+  "created_at": "2026-12-17",
+  "optional": [
+    "help",
+    "satellites"
+  ],
+  "reviewed": true
+}

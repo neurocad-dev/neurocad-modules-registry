@@ -1,0 +1,14 @@
+{
+  "name": "payments",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Приём оплаты Pro, вебхуки, ручное подтверждение",
+  "source": "https://github.com/neurocad-dev/module-payments",
+  "ui_path": "/payments",
+  "created_at": "2026-12-17",
+  "optional": [
+    "nalog",
+    "partners"
+  ],
+  "reviewed": true
+}

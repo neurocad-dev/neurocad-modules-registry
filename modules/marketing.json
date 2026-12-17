@@ -1,0 +1,9 @@
+{
+  "name": "marketing",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "План запуска, чек-лист задач, лиды и затраты",
+  "source": "https://github.com/neurocad-dev/module-marketing",
+  "ui_path": "/marketing",
+  "created_at": "2026-12-17"
+}

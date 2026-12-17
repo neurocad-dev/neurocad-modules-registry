@@ -1,0 +1,10 @@
+{
+  "name": "partners",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Реферальные коды, два уровня начислений, выплаты",
+  "source": "https://github.com/neurocad-dev/module-partners",
+  "ui_path": "/partners",
+  "created_at": "2026-12-17",
+  "reviewed": true
+}

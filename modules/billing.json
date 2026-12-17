@@ -1,0 +1,10 @@
+{
+  "name": "billing",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Pro-подписка, промокоды, месячный лимит токенов",
+  "source": "https://github.com/neurocad-dev/module-billing",
+  "ui_path": "/billing",
+  "created_at": "2026-12-17",
+  "reviewed": true
+}

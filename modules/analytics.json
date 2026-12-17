@@ -1,0 +1,9 @@
+{
+  "name": "analytics",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Сбор визитов (UTM, источники, устройства, гео) и дашборд для админ-панели",
+  "source": "https://github.com/neurocad-dev/module-analytics",
+  "ui_path": "/analytics",
+  "created_at": "2026-12-17"
+}

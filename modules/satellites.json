@@ -1,0 +1,9 @@
+{
+  "name": "satellites",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Доступность, sitemap, статьи, посещения доменов-спутников",
+  "source": "https://github.com/neurocad-dev/module-satellites",
+  "ui_path": "/satellites",
+  "created_at": "2026-12-17"
+}

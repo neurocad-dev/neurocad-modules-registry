@@ -1,0 +1,10 @@
+{
+  "name": "agents",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Сводка агентной системы: задачи, план, лента событий",
+  "source": "https://github.com/neurocad-dev/module-agents",
+  "ui_path": "/agents",
+  "created_at": "2026-12-17",
+  "reviewed": true
+}

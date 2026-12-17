@@ -1,0 +1,9 @@
+{
+  "name": "impersonate",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Вход администратора под клиентом для чтения переписки",
+  "source": "https://github.com/neurocad-dev/module-impersonate",
+  "ui_path": "",
+  "created_at": "2026-12-17"
+}

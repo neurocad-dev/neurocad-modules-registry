@@ -1,0 +1,10 @@
+{
+  "name": "legal",
+  "owner": "neurocad-dev",
+  "version": "0.1.0",
+  "description": "Политика конфиденциальности, правила использования, реквизиты",
+  "source": "https://github.com/neurocad-dev/module-legal",
+  "ui_path": "",
+  "created_at": "2026-12-17",
+  "reviewed": true
+}
